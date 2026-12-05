@@ -6,6 +6,15 @@ console.log(campaignName);
 console.log(budget);
 console.log(visitors);
 
-visitors = visitors + 200;
+visitors+= 200;
 console.log(visitors);
+
+const google=1500;
+const facebook = 800;
+const instagram = 600;
+let totalVisitors = 0
+
+totalVisitors += facebook + instagram + google;
+console.log(totalVisitors);
+
 
