@@ -1,4 +1,4 @@
-const campaignName = "November Campaign";
+/*const campaignName = "November Campaign";
 const budget = 5000;
 let visitors = 1500;
 
@@ -15,6 +15,32 @@ const instagram = 600;
 let totalVisitors = 0
 
 totalVisitors += facebook + instagram + google;
+
 console.log(totalVisitors);
 
+
+
+const visitors =1500;
+const conversions = 75;
+const conversionRate = conversions / visitors * 100;
+
+console.log("Conversion rate: " + conversionRate + "%");
+*/
+
+const budget = 5000;
+const clicks = 2500;
+const conversions = 100;
+const revenue = 15000;
+
+const cpc = budget / clicks;
+const cpa = budget / conversions;
+const roas = revenue / budget;
+const converstionValue = revenue / conversions;
+const difference = revenue - budget;
+
+console.log("CPC: " + cpc + " kr");
+console.log("CPA: " + cpa + " kr");
+console.log("ROAS: " + roas + "x");
+console.log("Average Conversion Value: " + converstionValue + " kr");
+console.log("Revenue minus ad spend: " + difference + " kr");
 
